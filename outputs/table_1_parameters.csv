@@ -1,0 +1,22 @@
+Symbol,Meaning,Value / prior,Source
+G_CO,Eggshell CO conductance,14 ml day^-1 Torr^-1,eggshell physics
+m_egg,Egg mass assumed for the conductance,60 g,design
+V_b,Embryonic + extraembryonic blood volume (D9),0.5 ml (0.2-1.0),literature
+[Hb],Haemoglobin concentration (D9),7 g dL^-1 (5-9),literature
+kappa,Hufner constant (CO/O2 binding),1.34 ml g^-1,constant
+M,Haldane affinity constant,220 (135-250),human
+P_O2,Arterialised oxygen tension (embryo / adult),60 (45-90) / 95 mmHg,literature
+P_total,Total pressure,760 mmHg,constant
+C,Hb-bound CO store per unit CO partial pressure,0.17 ml Torr^-1,derived
+u_0,Endogenous COHb,0.8 pp,literature
+tau_P,Uptake time constant,18 min (5-46),derived
+K,Internal-dose EC50 (half-max HIF),calibrated (1.2 pp),fit to endpoints
+A,Maximal wall thickening,calibrated (190 um),fit to endpoints
+W_0,Baseline wall thickness,calibrated (397 um),fit to endpoints
+tau_H,Signalling lag,1.5 d (illustrative),assumed
+T,Incubation duration modelled,9 d,design
+C_l,"Luminal oxygen at the endocardium, control value",1 (relative units),illustrative
+C_crit,Core-oxygen viability threshold,0.2 (relative units),illustrative
+k,"Lumped Krogh coefficient, V/(2D)",1.92e-06 um^-2,illustrative
+beta,Fall in luminal oxygen per percentage point of COHb,6% pp^-1,illustrative
+W_max,Maximum sustainable wall thickness,645 um at zero CO,derived

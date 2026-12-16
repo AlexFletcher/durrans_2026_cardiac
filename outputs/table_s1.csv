@@ -1,0 +1,5 @@
+Model,Absolute heart weight,Heart weight / embryo weight
+null,0.1,0.09
+monotonic,0.13,0.04
+quadratic,0.49,0.68
+competing-process,0.28,0.19

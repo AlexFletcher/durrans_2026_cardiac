@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite both the paper and this repository."
+title: "Carbon monoxide and cardiac development: a benchmark-dose re-analysis"
+abstract: >-
+  Analysis code and data for a hierarchical Bayesian benchmark-dose
+  re-analysis of low-level carbon monoxide effects on cardiac development in
+  the chick embryo, with an internal-dose translation and a
+  diffusion-limited-growth account of the wall-thickness plateau.
+type: software
+authors:
+  - family-names: Durrans
+    given-names: Joshua
+    affiliation: "Sheffield Hallam University"
+  - family-names: Matias
+    given-names: Filipa R.
+    affiliation: "Polytechnic Institute of Lisbon"
+  - family-names: Fletcher
+    given-names: Alexander G.
+    affiliation: "University of Sheffield"
+    email: a.g.fletcher@sheffield.ac.uk
+  - family-names: Herigstad
+    given-names: Mari
+    affiliation: "Sheffield Hallam University"
+license: [MIT, CC-BY-4.0]   # MIT for the code, CC-BY-4.0 for the data in data/
+version: "1.0.0"
+date-released: "2026-12-15"
+# doi: 10.5281/zenodo.XXXXXXX   # add after archiving a release to Zenodo
+preferred-citation:
+  type: article
+  title: >-
+    Benchmark doses and a diffusion-limited-growth account of low-level carbon
+    monoxide effects on cardiac development in the chick embryo
+  authors:
+    - family-names: Durrans
+      given-names: Joshua
+    - family-names: Matias
+      given-names: Filipa R.
+    - family-names: Fletcher
+      given-names: Alexander G.
+    - family-names: Herigstad
+      given-names: Mari
+  journal: "Toxicology Research"
+  year: 2026
+  # doi: 10.xxxx/xxxxx            # add on acceptance
+references:
+  - type: article
+    title: "Carbon monoxide affects early cardiac development in an avian model"
+    authors:
+      - family-names: Matias
+        given-names: Filipa R.
+      - family-names: Groves
+        given-names: Isaac
+      - family-names: Durrans
+        given-names: Joshua
+      - family-names: Herigstad
+        given-names: Mari
+    journal: "Birth Defects Research"
+    year: 2024
+    volume: "116"
+    issue: "3"
+    doi: 10.1002/bdr2.2330
+    notes: "Source of the individual-embryo measurements re-analysed here."
